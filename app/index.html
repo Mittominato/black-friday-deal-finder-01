@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScout — Black Friday &amp; Cyber Monday 2026 deals, checked today</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, each checked on Nov 27, 2026, with sale price, usual price, discount and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">DealScout</p>
+    <h1>Black Friday &amp; Cyber Monday 2026</h1>
+    <p class="tagline" id="site-tagline">Real deals, checked today.</p>
+    <p class="checked" id="checked-line"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Sale summary">
+    <div class="stat"><span class="stat-num" id="stat-deals">–</span><span class="stat-label">deals checked</span></div>
+    <div class="stat"><span class="stat-num" id="stat-saved">–</span><span class="stat-label">total savings</span></div>
+    <div class="stat"><span class="stat-num" id="stat-best">–</span><span class="stat-label">biggest discount</span></div>
+    <div class="stat"><span class="stat-num" id="stat-newlows">–</span><span class="stat-label">record lows</span></div>
+  </section>
+
+  <section id="deal-list">
+    <div class="controls">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off">
+      </label>
+      <div class="control-row">
+        <label>Store
+          <select id="filter-store"></select>
+        </label>
+        <label>Discount
+          <select id="filter-discount">
+            <option value="0">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="pct">Biggest % off</option>
+            <option value="saved">Biggest $ saving</option>
+            <option value="price">Lowest price</option>
+            <option value="verdict">Best verdict first</option>
+          </select>
+        </label>
+        <button id="clear-filters" type="button">Clear filters</button>
+      </div>
+      <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    </div>
+
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <noscript><p class="empty">DealScout needs JavaScript to filter and sort its deals. All 27 deals were checked on Nov 27, 2026 — the list, prices and sources are in the site's own data file, app/deals.js.</p></noscript>
+    <div class="grid" id="deal-grid"></div>
+    <div class="empty" id="empty-state" hidden>
+      <p>No deals match those filters.</p>
+      <p>Try a different search, or clear the filters to see all deals.</p>
+    </div>
+  </section>
+
+  <section id="deal-detail" hidden></section>
+
+  <section class="verdict-key" aria-label="What the verdicts mean">
+    <h2>How to read a verdict</h2>
+    <ul>
+      <li><span class="verdict verdict-new-low">New low</span> — the cheapest price ever tracked for this product.</li>
+      <li><span class="verdict verdict-strong">Strong deal</span> — a deep cut on a real, current price.</li>
+      <li><span class="verdict verdict-routine">Routine sale</span> — a real cut, but small, or the same price has been around for weeks.</li>
+    </ul>
+    <p>Every discount on this page is computed from the sale price and the usual price shown next to it, so the figures always add up.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>How these deals were checked</h2>
+    <p>Each deal on this page was found and checked on November 27, 2026, by reading its price at the named store or in the deals source named on the deal. The source and the check date are shown on every deal. Prices move fast on Black Friday — always check the price at checkout before you buy.</p>
+    <p>DealScout is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart, Target, Dyson, Sony, Apple, Nintendo or any other store or brand named here. Store links go to the store's own site.</p>
+    <p>Built for the make.fun Black Friday deal finder bounty. Entry: black-friday-deal-finder-01.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
